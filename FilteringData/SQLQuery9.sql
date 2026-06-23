@@ -4,6 +4,14 @@
 	with as avera score greater than 430
 */
 
+-- SELECT
+-- 	country, 
+-- 	AVG(score) AS avg_score
+-- FROM customers
+-- WHERE score != 0
+-- GROUP BY country
+-- HAVING AVG(score) > 430
+
 SELECT 
 	country,
 	AVG(score) AS avg_score
